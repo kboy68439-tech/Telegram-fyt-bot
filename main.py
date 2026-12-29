@@ -58,7 +58,7 @@ TOKEN = '8692464096:AAGdJ4hm4nITnyAnRM77MB1OnAi0wvI2YOg'
 OWNER_ID = 6660636738
 ADMIN_ID = 6660636738
 YOUR_USERNAME = '@AKATSUKI_RUL3X'
-OWNER_NAME = 'LodeɼbʌʌZ'w Feɭııx'w'
+OWNER_NAME = 'FELIIX URF PRINCE'
 UPDATE_CHANNEL = 'https://t.me/akatsuki_era' #yeha chnl link dalo''
 FORCE_JOIN_CHANNELS = {
   "@akatsuki_era": "𝐎ғғɪᴄɪᴀʟ 𝐂ʜᴀɴɴᴇʟ 🖤"
